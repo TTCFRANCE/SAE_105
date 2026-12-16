@@ -1,16 +1,39 @@
 # SAE_105
 Repository pour la SAE 105 -- THEO CHESNEL & RONAN PANHALLEUX
 
-## Sommaire :
-* **1. [Organisation](#organisation)**
-* **2. [Tâches](#tâches)**
-  * **2.1 [Tâches à faire](#tâches-à-faire-)**
-  * **2.2 [Tâches en cours](#tâches-en-cours-)**
-  * **2.3 [Tâches faites](#tâches-faites-)**
+## Sommaire
+1. **[Objectif](#Objectif)**
+2. **[Organisation](#organisation)**
+3. **[Tâches](#Tâches)**
+   1. **[Tâches à faire](#tâches-à-faire)**
+   2. **[Tâches en cours](#tâches-en-cours)**
+   3. **[Tâches faites](#tâches-faites)**
+4. **[Répartition](#Répartition)**
+5. **[Planning](#Planning)**
+6. **[Évaluation](#Évaluation)**
 
-## Organisation 
 
-## Tâches 
+## Objectif 
+- L'objectif de la SAE est d'apprendre à traiter des données grâces à Python et certaines de ses bibliotèques tel que : Matplotlib, Pandas ou encore Datetime.
+
+## Organisation
+- Travail réparti en 10 heures de SAE, pour faire un projet en traitement de données.
+- Composé de 6 exercices à faire dans la forme : 4-1-2-4-1
+- Pour ce travail, nous avons décider de faire l'exercice 0 ensemble afin de pouvoir s'accorder sur notre façon de coder et avoir les mêmes habitudes pour mieux comprendre le code de son binôme.
+- On se partage le même dossier pour avoir les modifications de l'autre avec un repository commun sur Github.
+- Utilisation de l'extension Live Share pour avoir les modifications en temps relle pour une meilleure organisation et compréhension du code.
+- Compte rendu des modifications rapides dans le commit lors du dépôt sur Github pour tenir l'autre membre du binôme des changements effectués.
+- Mise en avant des tâches à faire, faites ou encore en cours pour voir l'avancée du projet qui devra suivre le diagramme de Gantt.
+- Recherche et documentation sur les sites de documentation officiel et autre.
+
+## Répartition
+La répartition du travail se fera de la façon suivante :
+- Le but est de chercher chacun de son côté l'exercice fait afin d'avoir une meilleure compréhension du sujet, du code et des notions abordées.
+  -- Cette façon de procédé n'est certe pas la plus rapide dans la durée du projet mais elle est surement plus efficace pour avoir une vraie maîtrise du projet réalisé.
+
+## Planning
+
+## Tâches
 
 ### Tâches à faire : 
 - Tâche 1
@@ -20,3 +43,6 @@ Repository pour la SAE 105 -- THEO CHESNEL & RONAN PANHALLEUX
 
 ### Tâches faites :
 - Tâche 3
+
+## Évaluation :
+Soutenance prévu la troisième semaine de l'année

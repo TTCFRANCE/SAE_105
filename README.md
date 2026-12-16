@@ -34,6 +34,12 @@ La répartition du travail se fera de la façon suivante :
 ## Planning
 Planning initialement prévu pour un projet qui se termine dans l'idéale 2 semaines avant la soutenance afin de pouvoir se laisser une grosse marge en cas de retard ou de complication rencontré lors du projet :
 
+| Tâche | Temps prévu | Début | Fin |
+| :--- | :---: | :---: | :---: |
+| Exemple de tâche 1 | 2h | 09:00 | 11:00 |
+| Exemple de tâche 2 | 1h30 | 11:00 | 12:30 |
+
+
 ## Tâches
 
 ### Tâches à faire : 

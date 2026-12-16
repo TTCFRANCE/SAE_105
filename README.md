@@ -4,13 +4,14 @@ Repository pour la SAE 105 -- THEO CHESNEL & RONAN PANHALLEUX
 ## Sommaire
 1. **[Objectif](#objectif)**
 2. **[Organisation](#organisation)**
-3. **[Tâches](#tâches)**
+3. **[Outils utilisés](#outils-utilisés)
+4. **[Tâches](#tâches)**
    1. **[Tâches à faire](#tâches-à-faire)**
    2. **[Tâches en cours](#tâches-en-cours)**
    3. **[Tâches faites](#tâches-faites)**
-4. **[Répartition](#répartition)**
-5. **[Planning](#planning)**
-6. **[Évaluation](#évaluation)**
+5. **[Répartition](#répartition)**
+6. **[Planning](#planning)**
+7. **[Évaluation](#évaluation)**
 
 ## Objectif
 - L'objectif de la SAE est d'apprendre à traiter des données grâce à Python et certaines de ses bibliothèques telles que : Matplotlib, Pandas ou encore Datetime.
@@ -24,6 +25,12 @@ Repository pour la SAE 105 -- THEO CHESNEL & RONAN PANHALLEUX
 - Compte rendu des modifications rapides dans le commit lors du dépôt sur Github pour tenir l'autre membre du binôme des changements effectués.
 - Mise en avant des tâches à faire, faites ou encore en cours pour voir l'avancée du projet qui devra suivre le diagramme de Gantt.
 - Recherche et documentation sur les sites de documentation officiels et autres.
+
+## Outils utilisés
+- Python
+- Matplotlib
+- Pandas
+- Datetime
 
 ## Répartition
 La répartition du travail se fera de la façon suivante :

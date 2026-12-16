@@ -31,7 +31,7 @@ La répartition du travail se fera de la façon suivante :
   - Cette façon de procéder n'est certes pas la plus rapide dans la durée du projet mais elle est sûrement plus efficace pour avoir une vraie maîtrise du projet réalisé.
 
 ## Planning
-Planning initialement prévu pour un projet qui se termine dans l'idéal 2 semaines avant la soutenance afin de pouvoir se laisser une grosse marge en cas de retard ou de complication rencontrée lors du projet :
+Planning initialement prévu pour un projet qui se termine dans l'idéale à la fin de la première semaine des vaca,nces de noël avec une date limite 2 semaines avant la soutenance afin de pouvoir se laisser une grosse marge en cas de retard ou de complication rencontrée lors du projet :
 
 | Tâche | Temps prévu | Début | Fin |
 | :--- | :---: | :---: | :---: |

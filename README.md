@@ -4,7 +4,7 @@ Repository pour la SAE 105 -- THEO CHESNEL & RONAN PANHALLEUX
 ## Sommaire
 1. **[Objectif](#objectif)**
 2. **[Organisation](#organisation)**
-3. **[Outils utilisés](#outils-utilisés)
+3. **[Outils utilisés](#outils-utilisés)**
 4. **[Tâches](#tâches)**
    1. **[Tâches à faire](#tâches-à-faire)**
    2. **[Tâches en cours](#tâches-en-cours)**

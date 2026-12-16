@@ -32,6 +32,7 @@ La répartition du travail se fera de la façon suivante :
   -- Cette façon de procédé n'est certe pas la plus rapide dans la durée du projet mais elle est surement plus efficace pour avoir une vraie maîtrise du projet réalisé.
 
 ## Planning
+Planning initialement prévu pour un projet qui se termine dans l'idéale 2 semaines avant la soutenance afin de pouvoir se laisser une grosse marge en cas de retard ou de complication rencontré lors du projet :
 
 ## Tâches
 
@@ -45,4 +46,4 @@ La répartition du travail se fera de la façon suivante :
 - Tâche 3
 
 ## Évaluation :
-Soutenance prévu la troisième semaine de l'année
+Soutenance & contrôle prévu la troisième semaine de l'année (Prévue le 19 Janvier)

@@ -40,10 +40,14 @@ La répartition du travail se fera de la façon suivante :
 ## Planning
 Planning initialement prévu pour un projet qui se termine dans l'idéale à la fin de la première semaine des vaca,nces de noël avec une date limite 2 semaines avant la soutenance afin de pouvoir se laisser une grosse marge en cas de retard ou de complication rencontrée lors du projet :
 
-| Tâche | Temps prévu | Début | Fin |
-| :--- | :---: | :---: | :---: |
-| Exemple de tâche 1 | 2h | 09:00 | 11:00 |
-| Exemple de tâche 2 | 1h30 | 11:00 | 12:30 |
+| Tâche | Temps prévu | Date | Début | Fin |
+| :--- | :---: | :---: | :---: | :---: |
+| Exercice 0 | 1 jour | Vendredi 18 Décembre | 09:00 | Indéterminé |
+| Exercice 1 | 1 jour | Samedi 19 Décembre | 09:00 | Indéterminé |
+| Exercice 2 | 1 jour | Dimanche 20 Décembre | 09:00 | Indéterminé |
+| Exercice 3 | 1 jour | Lundi 21 Décembre | 11:00 | Indéterminé |
+| Exercice 4 | 1 jour | Mardi 22 Décembre | 09:00 | Indéterminé |
+| Exercice 5 | 1 jour | Mercredi 23 Décembre | 09:00 | Indéterminé |
 
 ## Tâches
 ### Tâches à faire

@@ -2,54 +2,51 @@
 Repository pour la SAE 105 -- THEO CHESNEL & RONAN PANHALLEUX
 
 ## Sommaire
-1. **[Objectif](#Objectif)**
+1. **[Objectif](#objectif)**
 2. **[Organisation](#organisation)**
-3. **[Tâches](#Tâches)**
+3. **[Tâches](#tâches)**
    1. **[Tâches à faire](#tâches-à-faire)**
    2. **[Tâches en cours](#tâches-en-cours)**
    3. **[Tâches faites](#tâches-faites)**
-4. **[Répartition](#Répartition)**
-5. **[Planning](#Planning)**
-6. **[Évaluation](#Évaluation)**
+4. **[Répartition](#répartition)**
+5. **[Planning](#planning)**
+6. **[Évaluation](#évaluation)**
 
-
-## Objectif 
-- L'objectif de la SAE est d'apprendre à traiter des données grâces à Python et certaines de ses bibliotèques tel que : Matplotlib, Pandas ou encore Datetime.
+## Objectif
+- L'objectif de la SAE est d'apprendre à traiter des données grâce à Python et certaines de ses bibliothèques telles que : Matplotlib, Pandas ou encore Datetime.
 
 ## Organisation
 - Travail réparti en 10 heures de SAE, pour faire un projet en traitement de données.
 - Composé de 6 exercices à faire dans la forme : 4-1-2-4-1
-- Pour ce travail, nous avons décider de faire l'exercice 0 ensemble afin de pouvoir s'accorder sur notre façon de coder et avoir les mêmes habitudes pour mieux comprendre le code de son binôme.
+- Pour ce travail, nous avons décidé de faire l'exercice 0 ensemble afin de pouvoir s'accorder sur notre façon de coder et avoir les mêmes habitudes pour mieux comprendre le code de son binôme.
 - On se partage le même dossier pour avoir les modifications de l'autre avec un repository commun sur Github.
-- Utilisation de l'extension Live Share pour avoir les modifications en temps relle pour une meilleure organisation et compréhension du code.
+- Utilisation de l'extension Live Share pour avoir les modifications en temps réel pour une meilleure organisation et compréhension du code.
 - Compte rendu des modifications rapides dans le commit lors du dépôt sur Github pour tenir l'autre membre du binôme des changements effectués.
 - Mise en avant des tâches à faire, faites ou encore en cours pour voir l'avancée du projet qui devra suivre le diagramme de Gantt.
-- Recherche et documentation sur les sites de documentation officiel et autre.
+- Recherche et documentation sur les sites de documentation officiels et autres.
 
 ## Répartition
 La répartition du travail se fera de la façon suivante :
 - Le but est de chercher chacun de son côté l'exercice fait afin d'avoir une meilleure compréhension du sujet, du code et des notions abordées.
-  -- Cette façon de procédé n'est certe pas la plus rapide dans la durée du projet mais elle est surement plus efficace pour avoir une vraie maîtrise du projet réalisé.
+  - Cette façon de procéder n'est certes pas la plus rapide dans la durée du projet mais elle est sûrement plus efficace pour avoir une vraie maîtrise du projet réalisé.
 
 ## Planning
-Planning initialement prévu pour un projet qui se termine dans l'idéale 2 semaines avant la soutenance afin de pouvoir se laisser une grosse marge en cas de retard ou de complication rencontré lors du projet :
+Planning initialement prévu pour un projet qui se termine dans l'idéal 2 semaines avant la soutenance afin de pouvoir se laisser une grosse marge en cas de retard ou de complication rencontrée lors du projet :
 
 | Tâche | Temps prévu | Début | Fin |
 | :--- | :---: | :---: | :---: |
 | Exemple de tâche 1 | 2h | 09:00 | 11:00 |
 | Exemple de tâche 2 | 1h30 | 11:00 | 12:30 |
 
-
 ## Tâches
-
-### Tâches à faire : 
+### Tâches à faire
 - Tâche 1
 
-### Tâches en cours :
+### Tâches en cours
 - Tâche 2
 
-### Tâches faites :
+### Tâches faites
 - Tâche 3
 
-## Évaluation :
+## Évaluation
 Soutenance & contrôle prévu la troisième semaine de l'année (Prévue le 19 Janvier)

@@ -49,6 +49,8 @@ Planning initialement prévu pour un projet qui se termine dans l'idéale à la 
 | Exercice 4 | 1 jour | Mardi 22 Décembre | 09:00 | Indéterminé |
 | Exercice 5 | 1 jour | Mercredi 23 Décembre | 09:00 | Indéterminé |
 
+Faire une réunion de mise en route du projet pour voir l'avancement et la mise en page pour préparer et se rafraîchir les idées avant la soutenance.
+
 ## Tâches
 ### Tâches à faire
 - Exercice 0

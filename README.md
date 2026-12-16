@@ -51,13 +51,16 @@ Planning initialement prévu pour un projet qui se termine dans l'idéale à la 
 
 ## Tâches
 ### Tâches à faire
-- Tâche 1
+- Exercice 0
+- Exercice 1
+- Exercice 2
+- Exercice 3
+- Exercice 4
+- Exercice 5
 
 ### Tâches en cours
-- Tâche 2
 
 ### Tâches faites
-- Tâche 3
 
 ## Évaluation
 Soutenance & contrôle prévu la troisième semaine de l'année (Prévue le 19 Janvier)
